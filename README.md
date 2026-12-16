@@ -1,10 +1,9 @@
-# Nexora-Websites
 # Harlow & Vane Plumbing — Front-End Website
 
 A clean, responsive marketing website built for a residential and light-commercial plumbing company. Designed around clarity, fast mobile performance, and effortless quote requests.
 
 ## Live Demo
-[View Live Site](https://your-username.github.io/your-repo-name/)
+[View Live Site](https://nexorawebsitecreation-gif.github.io/Nexora-Websites/)
 
 ## Features
 - **Editorial Visual Design:** Warm stone and slate palette with dark-mode support (`prefers-color-scheme`) and refined typography.
